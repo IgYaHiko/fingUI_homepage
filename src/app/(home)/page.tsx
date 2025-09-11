@@ -4,6 +4,8 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import ComponentsShowcase from './components/ComponentsShowcase'
 import ButtonShowcase from './components/ButtonShowcase'
+import Testimonials from './components/Testimonials'
+
 
 
 const  Page = () => {
@@ -13,6 +15,10 @@ const  Page = () => {
      <Hero/>
      <ComponentsShowcase/>
      <ButtonShowcase/>
+     <Testimonials/>
+
+
+
    </Layout>
   )
 }
