@@ -5,6 +5,7 @@ import { SparklesIcon } from 'lucide-react';
 import React, { useRef } from 'react'
 import TestiRow from './TestiRow';
 import { testimonials } from '@/constant/constant';
+import { Three3dPng } from '../../../../public/assets/images/images';
 
 const Testimonials = () => {
   const sectionRef = useRef(null);
@@ -15,7 +16,7 @@ const Testimonials = () => {
 
   const translateY = useTransform(scrollYProgress, [0,1], [150, -150]);
   return (
-    <section ref={sectionRef} className='py-20 overflow-x-clip'>
+    <section ref={sectionRef} className='py-20 overflow-x-clip relative'>
         <div className='container mx-auto'>
             <div className='flex flex-col items-center gap-y-5'>
                  <div className='w-fit border rounded-2xl px-4 py-1 flex items-center gap-2'>
@@ -40,6 +41,15 @@ const Testimonials = () => {
           reverse
          />
          </div>
+
+         <motion.img
+           src={Three3dPng.Three3d3.src}
+           alt=''
+           width={262}
+           height={262}
+           style={{translateY}}
+           className='hidden md:block absolute right-32 -top-2'
+         />
             </div>
         </div>
     </section>

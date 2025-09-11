@@ -5,6 +5,7 @@ import Hero from './components/Hero'
 import ComponentsShowcase from './components/ComponentsShowcase'
 import ButtonShowcase from './components/ButtonShowcase'
 import Testimonials from './components/Testimonials'
+import Work from './components/Work'
 
 
 
@@ -16,6 +17,7 @@ const  Page = () => {
      <ComponentsShowcase/>
      <ButtonShowcase/>
      <Testimonials/>
+     <Work/>
 
 
 
