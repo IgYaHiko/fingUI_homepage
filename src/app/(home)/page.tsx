@@ -6,6 +6,7 @@ import ComponentsShowcase from './components/ComponentsShowcase'
 import ButtonShowcase from './components/ButtonShowcase'
 import Testimonials from './components/Testimonials'
 import Work from './components/Work'
+import Link from './components/Link'
 
 
 
@@ -18,6 +19,7 @@ const  Page = () => {
      <ButtonShowcase/>
      <Testimonials/>
      <Work/>
+     <Link/>
 
 
 
