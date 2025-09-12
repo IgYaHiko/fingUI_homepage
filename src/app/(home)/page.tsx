@@ -8,6 +8,7 @@ import Testimonials from './components/Testimonials'
 import Work from './components/Work'
 import Link from './components/Link'
 import Faq from './components/Faq'
+import Footer from './components/Footer'
 
 
 
@@ -22,6 +23,7 @@ const  Page = () => {
      <Work/>
      <Link/>
      <Faq/>
+     <Footer/>
 
 
 
