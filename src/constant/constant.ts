@@ -74,3 +74,32 @@ export const testimonials: Testimonial[] = [
     image: AVATAR.testiNine,
   },
 ];
+
+
+export interface FAQ  {
+   question: string,
+   answer: string
+}
+export const faq: FAQ[] = 
+[
+  {
+    question: "What is FingUI?",
+    answer: "FingUI is an AI-powered UI builder that helps you design beautiful, responsive components without writing complex code. Simply describe what you need — and FingUI generates it instantly."
+  },
+  {
+    question: "Do I need design skills to use FingUI?",
+    answer: "Nope! FingUI is built for everyone — from beginners to pro developers. You just explain your idea, and FingUI turns it into clean, production-ready UI."
+  },
+  {
+    question: "Does FingUI support light and dark themes?",
+    answer: "Yes! FingUI comes with automatic theme toggling. You can seamlessly switch between elegant light mode and sleek dark mode for your components."
+  },
+  {
+    question: "Is FingUI responsive?",
+    answer: "Absolutely. Every component generated with FingUI is fully responsive and adapts perfectly to mobile, tablet, and desktop screens."
+  },
+  {
+    question: "Can I customize the components FingUI generates?",
+    answer: "Of course! FingUI gives you ready-made components, but you can easily tweak styles, layouts, and animations to match your brand."
+  },
+]
